@@ -1,0 +1,541 @@
+{
+  "success": true,
+  "video_id": "9b786cce-cb35-4d3f-9927-7e9c135e20fd",
+  "filename": "9b786cce-cb35-4d3f-9927-7e9c135e20fd.mp4",
+  "model": "small",
+  "engine": "faster-whisper",
+  "device": "cuda",
+  "language": "kn",
+  "language_probability": 0.8472,
+  "duration_seconds": 74.091,
+  "segment_count": 7,
+  "word_count": 39,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 28.14,
+      "text": "ಕಾನೀ ಲಾನ ಲಾ ಧಲಟಾಯು ಟೂಗೆ ಱಾತೋಲಂ ಶಿಗಽಳ್ ರ ಗೆಲ್ ಕೃಹಾಳ್ ಕೆಯಂಗಲನ ಮಾಸೋಸಿ ಹಿಮಗಾಗೆ ವಾತರ್..ತು ಹಂಗೇ ಸಿಗೇ ಹೀಲರ behavioral",
+      "words": [
+        {
+          "word": "ಕಾನೀ",
+          "start": 0.0,
+          "end": 0.44,
+          "probability": 0.3034
+        },
+        {
+          "word": "ಲಾನ",
+          "start": 0.44,
+          "end": 7.06,
+          "probability": 0.3856
+        },
+        {
+          "word": "ಲಾ",
+          "start": 7.06,
+          "end": 7.06,
+          "probability": 0.3164
+        },
+        {
+          "word": "ಧಲಟಾಯು",
+          "start": 7.06,
+          "end": 18.3,
+          "probability": 0.2606
+        },
+        {
+          "word": "ಟೂಗೆ",
+          "start": 18.3,
+          "end": 19.26,
+          "probability": 0.3396
+        },
+        {
+          "word": "ಱಾತೋಲಂ",
+          "start": 19.26,
+          "end": 21.06,
+          "probability": 0.353
+        },
+        {
+          "word": "ಶಿಗಽಳ್",
+          "start": 21.06,
+          "end": 22.3,
+          "probability": 0.3395
+        },
+        {
+          "word": "ರ",
+          "start": 22.3,
+          "end": 22.54,
+          "probability": 0.1181
+        },
+        {
+          "word": "ಗೆಲ್",
+          "start": 22.54,
+          "end": 22.54,
+          "probability": 0.207
+        },
+        {
+          "word": "ಕೃಹಾಳ್",
+          "start": 22.54,
+          "end": 22.54,
+          "probability": 0.283
+        },
+        {
+          "word": "ಕೆಯಂಗಲನ",
+          "start": 22.54,
+          "end": 22.86,
+          "probability": 0.3406
+        },
+        {
+          "word": "ಮಾಸೋಸಿ",
+          "start": 22.86,
+          "end": 22.88,
+          "probability": 0.3912
+        },
+        {
+          "word": "ಹಿಮಗಾಗೆ",
+          "start": 22.88,
+          "end": 25.3,
+          "probability": 0.3861
+        },
+        {
+          "word": "ವಾತರ್..ತು",
+          "start": 25.3,
+          "end": 28.0,
+          "probability": 0.3231
+        },
+        {
+          "word": "ಹಂಗೇ",
+          "start": 28.0,
+          "end": 28.14,
+          "probability": 0.3208
+        },
+        {
+          "word": "ಸಿಗೇ",
+          "start": 28.14,
+          "end": 28.14,
+          "probability": 0.3988
+        },
+        {
+          "word": "ಹೀಲರ",
+          "start": 28.14,
+          "end": 28.14,
+          "probability": 0.2909
+        },
+        {
+          "word": "behavioral",
+          "start": 28.14,
+          "end": 28.14,
+          "probability": 0.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 58.5,
+      "end": 60.14,
+      "text": "अद्येने माडुद्रूनु",
+      "words": [
+        {
+          "word": "अद्येने",
+          "start": 58.5,
+          "end": 59.38,
+          "probability": 0.5827
+        },
+        {
+          "word": "माडुद्रूनु",
+          "start": 59.38,
+          "end": 60.14,
+          "probability": 0.661
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 60.14,
+      "end": 62.5,
+      "text": "नाम अईट्यासु, नाम गिरो स्किल्सु",
+      "words": [
+        {
+          "word": "नाम",
+          "start": 60.14,
+          "end": 60.44,
+          "probability": 0.5425
+        },
+        {
+          "word": "अईट्यासु,",
+          "start": 60.44,
+          "end": 61.24,
+          "probability": 0.6276
+        },
+        {
+          "word": "नाम",
+          "start": 61.32,
+          "end": 61.54,
+          "probability": 0.958
+        },
+        {
+          "word": "गिरो",
+          "start": 61.54,
+          "end": 61.78,
+          "probability": 0.6305
+        },
+        {
+          "word": "स्किल्सु",
+          "start": 61.78,
+          "end": 62.5,
+          "probability": 0.6564
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 62.5,
+      "end": 64.26,
+      "text": "नाम वस्दाग बरो क्रियाटिविटिना",
+      "words": [
+        {
+          "word": "नाम",
+          "start": 62.5,
+          "end": 62.86,
+          "probability": 0.8201
+        },
+        {
+          "word": "वस्दाग",
+          "start": 62.86,
+          "end": 63.58,
+          "probability": 0.687
+        },
+        {
+          "word": "बरो",
+          "start": 63.58,
+          "end": 63.82,
+          "probability": 0.5692
+        },
+        {
+          "word": "क्रियाटिविटिना",
+          "start": 63.82,
+          "end": 64.26,
+          "probability": 0.6074
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 64.74,
+      "end": 66.36,
+      "text": "यावत्य कित्मागा।",
+      "words": [
+        {
+          "word": "यावत्य",
+          "start": 64.74,
+          "end": 65.4,
+          "probability": 0.642
+        },
+        {
+          "word": "कित्मागा।",
+          "start": 65.4,
+          "end": 66.36,
+          "probability": 0.5814
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 66.36,
+      "end": 68.54,
+      "text": "तो इन्मेल नाद्रू जन्रेट माडुद्दू",
+      "words": [
+        {
+          "word": "तो",
+          "start": 66.36,
+          "end": 66.62,
+          "probability": 0.3477
+        },
+        {
+          "word": "इन्मेल",
+          "start": 66.62,
+          "end": 67.06,
+          "probability": 0.5804
+        },
+        {
+          "word": "नाद्रू",
+          "start": 67.06,
+          "end": 67.5,
+          "probability": 0.612
+        },
+        {
+          "word": "जन्रेट",
+          "start": 67.5,
+          "end": 67.92,
+          "probability": 0.5763
+        },
+        {
+          "word": "माडुद्दू",
+          "start": 67.92,
+          "end": 68.54,
+          "probability": 0.6948
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 68.54,
+      "end": 69.92,
+      "text": "रिएल्ला फोटोस्ता कोल्द्रे",
+      "words": [
+        {
+          "word": "रिएल्ला",
+          "start": 68.54,
+          "end": 68.98,
+          "probability": 0.6116
+        },
+        {
+          "word": "फोटोस्ता",
+          "start": 68.98,
+          "end": 69.5,
+          "probability": 0.6153
+        },
+        {
+          "word": "कोल्द्रे",
+          "start": 69.5,
+          "end": 69.92,
+          "probability": 0.539
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "ಕಾನೀ",
+      "start": 0.0,
+      "end": 0.44,
+      "probability": 0.3034
+    },
+    {
+      "word": "ಲಾನ",
+      "start": 0.44,
+      "end": 7.06,
+      "probability": 0.3856
+    },
+    {
+      "word": "ಲಾ",
+      "start": 7.06,
+      "end": 7.06,
+      "probability": 0.3164
+    },
+    {
+      "word": "ಧಲಟಾಯು",
+      "start": 7.06,
+      "end": 18.3,
+      "probability": 0.2606
+    },
+    {
+      "word": "ಟೂಗೆ",
+      "start": 18.3,
+      "end": 19.26,
+      "probability": 0.3396
+    },
+    {
+      "word": "ಱಾತೋಲಂ",
+      "start": 19.26,
+      "end": 21.06,
+      "probability": 0.353
+    },
+    {
+      "word": "ಶಿಗಽಳ್",
+      "start": 21.06,
+      "end": 22.3,
+      "probability": 0.3395
+    },
+    {
+      "word": "ರ",
+      "start": 22.3,
+      "end": 22.54,
+      "probability": 0.1181
+    },
+    {
+      "word": "ಗೆಲ್",
+      "start": 22.54,
+      "end": 22.54,
+      "probability": 0.207
+    },
+    {
+      "word": "ಕೃಹಾಳ್",
+      "start": 22.54,
+      "end": 22.54,
+      "probability": 0.283
+    },
+    {
+      "word": "ಕೆಯಂಗಲನ",
+      "start": 22.54,
+      "end": 22.86,
+      "probability": 0.3406
+    },
+    {
+      "word": "ಮಾಸೋಸಿ",
+      "start": 22.86,
+      "end": 22.88,
+      "probability": 0.3912
+    },
+    {
+      "word": "ಹಿಮಗಾಗೆ",
+      "start": 22.88,
+      "end": 25.3,
+      "probability": 0.3861
+    },
+    {
+      "word": "ವಾತರ್..ತು",
+      "start": 25.3,
+      "end": 28.0,
+      "probability": 0.3231
+    },
+    {
+      "word": "ಹಂಗೇ",
+      "start": 28.0,
+      "end": 28.14,
+      "probability": 0.3208
+    },
+    {
+      "word": "ಸಿಗೇ",
+      "start": 28.14,
+      "end": 28.14,
+      "probability": 0.3988
+    },
+    {
+      "word": "ಹೀಲರ",
+      "start": 28.14,
+      "end": 28.14,
+      "probability": 0.2909
+    },
+    {
+      "word": "behavioral",
+      "start": 28.14,
+      "end": 28.14,
+      "probability": 0.0
+    },
+    {
+      "word": "अद्येने",
+      "start": 58.5,
+      "end": 59.38,
+      "probability": 0.5827
+    },
+    {
+      "word": "माडुद्रूनु",
+      "start": 59.38,
+      "end": 60.14,
+      "probability": 0.661
+    },
+    {
+      "word": "नाम",
+      "start": 60.14,
+      "end": 60.44,
+      "probability": 0.5425
+    },
+    {
+      "word": "अईट्यासु,",
+      "start": 60.44,
+      "end": 61.24,
+      "probability": 0.6276
+    },
+    {
+      "word": "नाम",
+      "start": 61.32,
+      "end": 61.54,
+      "probability": 0.958
+    },
+    {
+      "word": "गिरो",
+      "start": 61.54,
+      "end": 61.78,
+      "probability": 0.6305
+    },
+    {
+      "word": "स्किल्सु",
+      "start": 61.78,
+      "end": 62.5,
+      "probability": 0.6564
+    },
+    {
+      "word": "नाम",
+      "start": 62.5,
+      "end": 62.86,
+      "probability": 0.8201
+    },
+    {
+      "word": "वस्दाग",
+      "start": 62.86,
+      "end": 63.58,
+      "probability": 0.687
+    },
+    {
+      "word": "बरो",
+      "start": 63.58,
+      "end": 63.82,
+      "probability": 0.5692
+    },
+    {
+      "word": "क्रियाटिविटिना",
+      "start": 63.82,
+      "end": 64.26,
+      "probability": 0.6074
+    },
+    {
+      "word": "यावत्य",
+      "start": 64.74,
+      "end": 65.4,
+      "probability": 0.642
+    },
+    {
+      "word": "कित्मागा।",
+      "start": 65.4,
+      "end": 66.36,
+      "probability": 0.5814
+    },
+    {
+      "word": "तो",
+      "start": 66.36,
+      "end": 66.62,
+      "probability": 0.3477
+    },
+    {
+      "word": "इन्मेल",
+      "start": 66.62,
+      "end": 67.06,
+      "probability": 0.5804
+    },
+    {
+      "word": "नाद्रू",
+      "start": 67.06,
+      "end": 67.5,
+      "probability": 0.612
+    },
+    {
+      "word": "जन्रेट",
+      "start": 67.5,
+      "end": 67.92,
+      "probability": 0.5763
+    },
+    {
+      "word": "माडुद्दू",
+      "start": 67.92,
+      "end": 68.54,
+      "probability": 0.6948
+    },
+    {
+      "word": "रिएल्ला",
+      "start": 68.54,
+      "end": 68.98,
+      "probability": 0.6116
+    },
+    {
+      "word": "फोटोस्ता",
+      "start": 68.98,
+      "end": 69.5,
+      "probability": 0.6153
+    },
+    {
+      "word": "कोल्द्रे",
+      "start": 69.5,
+      "end": 69.92,
+      "probability": 0.539
+    }
+  ]
+}

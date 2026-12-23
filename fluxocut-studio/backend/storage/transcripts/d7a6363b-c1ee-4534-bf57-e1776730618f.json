@@ -1,0 +1,1124 @@
+{
+  "success": true,
+  "video_id": "d7a6363b-c1ee-4534-bf57-e1776730618f",
+  "filename": "d7a6363b-c1ee-4534-bf57-e1776730618f.mp4",
+  "model": "small",
+  "device": "cuda",
+  "language": "kn",
+  "language_probability": 1,
+  "duration_seconds": 85.739,
+  "segment_count": 8,
+  "word_count": 87,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.78,
+      "text": "one of the best couples i have seen so far is my dad",
+      "words": [
+        {
+          "word": "one",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.01
+        },
+        {
+          "word": "of",
+          "start": 0.16,
+          "end": 0.4,
+          "probability": 0.9736
+        },
+        {
+          "word": "the",
+          "start": 0.4,
+          "end": 0.54,
+          "probability": 0.9746
+        },
+        {
+          "word": "best",
+          "start": 0.54,
+          "end": 0.96,
+          "probability": 0.9717
+        },
+        {
+          "word": "couples",
+          "start": 0.96,
+          "end": 1.46,
+          "probability": 0.9478
+        },
+        {
+          "word": "i",
+          "start": 1.46,
+          "end": 1.68,
+          "probability": 0.0306
+        },
+        {
+          "word": "have",
+          "start": 1.68,
+          "end": 1.78,
+          "probability": 0.4094
+        },
+        {
+          "word": "seen",
+          "start": 1.78,
+          "end": 1.9,
+          "probability": 0.6567
+        },
+        {
+          "word": "so",
+          "start": 1.9,
+          "end": 2.72,
+          "probability": 0.0793
+        },
+        {
+          "word": "far",
+          "start": 2.72,
+          "end": 2.88,
+          "probability": 0.9229
+        },
+        {
+          "word": "is",
+          "start": 2.88,
+          "end": 3.1,
+          "probability": 0.5078
+        },
+        {
+          "word": "my",
+          "start": 3.1,
+          "end": 3.5,
+          "probability": 0.5601
+        },
+        {
+          "word": "dad",
+          "start": 3.5,
+          "end": 3.78,
+          "probability": 0.428
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.78,
+      "end": 7.68,
+      "text": "he is very matured and he is doing his childish work",
+      "words": [
+        {
+          "word": "he",
+          "start": 3.78,
+          "end": 4.32,
+          "probability": 0.0825
+        },
+        {
+          "word": "is",
+          "start": 4.32,
+          "end": 5.22,
+          "probability": 0.5845
+        },
+        {
+          "word": "very",
+          "start": 5.22,
+          "end": 5.44,
+          "probability": 0.1898
+        },
+        {
+          "word": "matured",
+          "start": 5.44,
+          "end": 6.44,
+          "probability": 0.5815
+        },
+        {
+          "word": "and",
+          "start": 6.44,
+          "end": 6.74,
+          "probability": 0.4053
+        },
+        {
+          "word": "he",
+          "start": 6.74,
+          "end": 6.86,
+          "probability": 0.2404
+        },
+        {
+          "word": "is",
+          "start": 6.86,
+          "end": 6.92,
+          "probability": 0.3728
+        },
+        {
+          "word": "doing",
+          "start": 6.92,
+          "end": 6.92,
+          "probability": 0.251
+        },
+        {
+          "word": "his",
+          "start": 6.92,
+          "end": 7.0,
+          "probability": 0.1089
+        },
+        {
+          "word": "childish",
+          "start": 7.0,
+          "end": 7.32,
+          "probability": 0.4333
+        },
+        {
+          "word": "work",
+          "start": 7.32,
+          "end": 7.68,
+          "probability": 0.0991
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.68,
+      "end": 14.26,
+      "text": "but in your knowledge acting childish relationship doesn't mean it's a cringe",
+      "words": [
+        {
+          "word": "but",
+          "start": 7.68,
+          "end": 8.7,
+          "probability": 0.0569
+        },
+        {
+          "word": "in",
+          "start": 8.7,
+          "end": 9.58,
+          "probability": 0.2113
+        },
+        {
+          "word": "your",
+          "start": 9.58,
+          "end": 9.68,
+          "probability": 0.6011
+        },
+        {
+          "word": "knowledge",
+          "start": 9.68,
+          "end": 10.06,
+          "probability": 0.064
+        },
+        {
+          "word": "acting",
+          "start": 10.06,
+          "end": 11.3,
+          "probability": 0.246
+        },
+        {
+          "word": "childish",
+          "start": 11.3,
+          "end": 12.12,
+          "probability": 0.7532
+        },
+        {
+          "word": "relationship",
+          "start": 12.12,
+          "end": 13.0,
+          "probability": 0.233
+        },
+        {
+          "word": "doesn't",
+          "start": 13.0,
+          "end": 13.36,
+          "probability": 0.7695
+        },
+        {
+          "word": "mean",
+          "start": 13.36,
+          "end": 13.64,
+          "probability": 0.7803
+        },
+        {
+          "word": "it's",
+          "start": 13.64,
+          "end": 13.94,
+          "probability": 0.5913
+        },
+        {
+          "word": "a",
+          "start": 13.94,
+          "end": 14.02,
+          "probability": 0.604
+        },
+        {
+          "word": "cringe",
+          "start": 14.02,
+          "end": 14.26,
+          "probability": 0.8931
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 14.26,
+      "end": 19.56,
+      "text": "i usually make videos in instagram like transition videos,transformation and all",
+      "words": [
+        {
+          "word": "i",
+          "start": 14.26,
+          "end": 14.72,
+          "probability": 0.3372
+        },
+        {
+          "word": "usually",
+          "start": 14.72,
+          "end": 15.12,
+          "probability": 0.9565
+        },
+        {
+          "word": "make",
+          "start": 15.12,
+          "end": 15.42,
+          "probability": 0.9546
+        },
+        {
+          "word": "videos",
+          "start": 15.42,
+          "end": 15.86,
+          "probability": 0.9082
+        },
+        {
+          "word": "in",
+          "start": 15.86,
+          "end": 16.12,
+          "probability": 0.5664
+        },
+        {
+          "word": "instagram",
+          "start": 16.12,
+          "end": 16.6,
+          "probability": 0.6011
+        },
+        {
+          "word": "like",
+          "start": 16.6,
+          "end": 17.3,
+          "probability": 0.7197
+        },
+        {
+          "word": "transition",
+          "start": 17.3,
+          "end": 17.74,
+          "probability": 0.8291
+        },
+        {
+          "word": "videos",
+          "start": 17.74,
+          "end": 18.22,
+          "probability": 0.8789
+        },
+        {
+          "word": ",transformation",
+          "start": 18.22,
+          "end": 18.96,
+          "probability": 0.6645
+        },
+        {
+          "word": "and",
+          "start": 18.96,
+          "end": 19.34,
+          "probability": 0.6021
+        },
+        {
+          "word": "all",
+          "start": 19.34,
+          "end": 19.56,
+          "probability": 0.9365
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 19.56,
+      "end": 22.84,
+      "text": "if you watch that you will know why i am doing this",
+      "words": [
+        {
+          "word": "if",
+          "start": 19.56,
+          "end": 20.84,
+          "probability": 0.1573
+        },
+        {
+          "word": "you",
+          "start": 20.84,
+          "end": 20.98,
+          "probability": 0.71
+        },
+        {
+          "word": "watch",
+          "start": 20.98,
+          "end": 21.08,
+          "probability": 0.2112
+        },
+        {
+          "word": "that",
+          "start": 21.08,
+          "end": 21.08,
+          "probability": 0.4614
+        },
+        {
+          "word": "you",
+          "start": 21.08,
+          "end": 21.52,
+          "probability": 0.137
+        },
+        {
+          "word": "will",
+          "start": 21.52,
+          "end": 21.78,
+          "probability": 0.2759
+        },
+        {
+          "word": "know",
+          "start": 21.78,
+          "end": 21.78,
+          "probability": 0.3062
+        },
+        {
+          "word": "why",
+          "start": 21.78,
+          "end": 22.1,
+          "probability": 0.4026
+        },
+        {
+          "word": "i",
+          "start": 22.1,
+          "end": 22.1,
+          "probability": 0.4639
+        },
+        {
+          "word": "am",
+          "start": 22.1,
+          "end": 22.1,
+          "probability": 0.3716
+        },
+        {
+          "word": "doing",
+          "start": 22.1,
+          "end": 22.1,
+          "probability": 0.7236
+        },
+        {
+          "word": "this",
+          "start": 22.1,
+          "end": 22.84,
+          "probability": 0.458
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 22.84,
+      "end": 24.54,
+      "text": "we are doing this video",
+      "words": [
+        {
+          "word": "we",
+          "start": 22.84,
+          "end": 23.44,
+          "probability": 0.1261
+        },
+        {
+          "word": "are",
+          "start": 23.44,
+          "end": 23.72,
+          "probability": 0.2332
+        },
+        {
+          "word": "doing",
+          "start": 23.72,
+          "end": 23.76,
+          "probability": 0.3032
+        },
+        {
+          "word": "this",
+          "start": 23.76,
+          "end": 24.22,
+          "probability": 0.6328
+        },
+        {
+          "word": "video",
+          "start": 24.22,
+          "end": 24.54,
+          "probability": 0.7349
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 25.74,
+      "end": 28.2,
+      "text": "my dad is very nice and he is very happy",
+      "words": [
+        {
+          "word": "my",
+          "start": 25.74,
+          "end": 26.06,
+          "probability": 0.0316
+        },
+        {
+          "word": "dad",
+          "start": 26.06,
+          "end": 26.3,
+          "probability": 0.1699
+        },
+        {
+          "word": "is",
+          "start": 26.3,
+          "end": 26.6,
+          "probability": 0.4324
+        },
+        {
+          "word": "very",
+          "start": 26.6,
+          "end": 26.88,
+          "probability": 0.7139
+        },
+        {
+          "word": "nice",
+          "start": 26.88,
+          "end": 27.26,
+          "probability": 0.3027
+        },
+        {
+          "word": "and",
+          "start": 27.26,
+          "end": 27.62,
+          "probability": 0.6089
+        },
+        {
+          "word": "he",
+          "start": 27.62,
+          "end": 27.78,
+          "probability": 0.3242
+        },
+        {
+          "word": "is",
+          "start": 27.78,
+          "end": 27.78,
+          "probability": 0.7324
+        },
+        {
+          "word": "very",
+          "start": 27.78,
+          "end": 27.78,
+          "probability": 0.7451
+        },
+        {
+          "word": "happy",
+          "start": 27.78,
+          "end": 28.2,
+          "probability": 0.582
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 29.1,
+      "end": 31.62,
+      "text": "if you watch that you will know why i am doing this",
+      "words": [
+        {
+          "word": "if",
+          "start": 29.1,
+          "end": 29.46,
+          "probability": 0.0141
+        },
+        {
+          "word": "you",
+          "start": 29.46,
+          "end": 29.62,
+          "probability": 0.8374
+        },
+        {
+          "word": "watch",
+          "start": 29.62,
+          "end": 29.8,
+          "probability": 0.0625
+        },
+        {
+          "word": "that",
+          "start": 29.8,
+          "end": 29.98,
+          "probability": 0.0164
+        },
+        {
+          "word": "you",
+          "start": 29.98,
+          "end": 30.3,
+          "probability": 0.0316
+        },
+        {
+          "word": "will",
+          "start": 30.3,
+          "end": 30.3,
+          "probability": 0.334
+        },
+        {
+          "word": "know",
+          "start": 30.3,
+          "end": 30.3,
+          "probability": 0.0737
+        },
+        {
+          "word": "why",
+          "start": 30.3,
+          "end": 30.3,
+          "probability": 0.0145
+        },
+        {
+          "word": "i",
+          "start": 30.3,
+          "end": 30.4,
+          "probability": 0.4336
+        },
+        {
+          "word": "am",
+          "start": 30.4,
+          "end": 31.16,
+          "probability": 0.1857
+        },
+        {
+          "word": "doing",
+          "start": 31.16,
+          "end": 31.6,
+          "probability": 0.2019
+        },
+        {
+          "word": "this",
+          "start": 31.6,
+          "end": 31.62,
+          "probability": 0.6426
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "one",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.01
+    },
+    {
+      "word": "of",
+      "start": 0.16,
+      "end": 0.4,
+      "probability": 0.9736
+    },
+    {
+      "word": "the",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9746
+    },
+    {
+      "word": "best",
+      "start": 0.54,
+      "end": 0.96,
+      "probability": 0.9717
+    },
+    {
+      "word": "couples",
+      "start": 0.96,
+      "end": 1.46,
+      "probability": 0.9478
+    },
+    {
+      "word": "i",
+      "start": 1.46,
+      "end": 1.68,
+      "probability": 0.0306
+    },
+    {
+      "word": "have",
+      "start": 1.68,
+      "end": 1.78,
+      "probability": 0.4094
+    },
+    {
+      "word": "seen",
+      "start": 1.78,
+      "end": 1.9,
+      "probability": 0.6567
+    },
+    {
+      "word": "so",
+      "start": 1.9,
+      "end": 2.72,
+      "probability": 0.0793
+    },
+    {
+      "word": "far",
+      "start": 2.72,
+      "end": 2.88,
+      "probability": 0.9229
+    },
+    {
+      "word": "is",
+      "start": 2.88,
+      "end": 3.1,
+      "probability": 0.5078
+    },
+    {
+      "word": "my",
+      "start": 3.1,
+      "end": 3.5,
+      "probability": 0.5601
+    },
+    {
+      "word": "dad",
+      "start": 3.5,
+      "end": 3.78,
+      "probability": 0.428
+    },
+    {
+      "word": "he",
+      "start": 3.78,
+      "end": 4.32,
+      "probability": 0.0825
+    },
+    {
+      "word": "is",
+      "start": 4.32,
+      "end": 5.22,
+      "probability": 0.5845
+    },
+    {
+      "word": "very",
+      "start": 5.22,
+      "end": 5.44,
+      "probability": 0.1898
+    },
+    {
+      "word": "matured",
+      "start": 5.44,
+      "end": 6.44,
+      "probability": 0.5815
+    },
+    {
+      "word": "and",
+      "start": 6.44,
+      "end": 6.74,
+      "probability": 0.4053
+    },
+    {
+      "word": "he",
+      "start": 6.74,
+      "end": 6.86,
+      "probability": 0.2404
+    },
+    {
+      "word": "is",
+      "start": 6.86,
+      "end": 6.92,
+      "probability": 0.3728
+    },
+    {
+      "word": "doing",
+      "start": 6.92,
+      "end": 6.92,
+      "probability": 0.251
+    },
+    {
+      "word": "his",
+      "start": 6.92,
+      "end": 7.0,
+      "probability": 0.1089
+    },
+    {
+      "word": "childish",
+      "start": 7.0,
+      "end": 7.32,
+      "probability": 0.4333
+    },
+    {
+      "word": "work",
+      "start": 7.32,
+      "end": 7.68,
+      "probability": 0.0991
+    },
+    {
+      "word": "but",
+      "start": 7.68,
+      "end": 8.7,
+      "probability": 0.0569
+    },
+    {
+      "word": "in",
+      "start": 8.7,
+      "end": 9.58,
+      "probability": 0.2113
+    },
+    {
+      "word": "your",
+      "start": 9.58,
+      "end": 9.68,
+      "probability": 0.6011
+    },
+    {
+      "word": "knowledge",
+      "start": 9.68,
+      "end": 10.06,
+      "probability": 0.064
+    },
+    {
+      "word": "acting",
+      "start": 10.06,
+      "end": 11.3,
+      "probability": 0.246
+    },
+    {
+      "word": "childish",
+      "start": 11.3,
+      "end": 12.12,
+      "probability": 0.7532
+    },
+    {
+      "word": "relationship",
+      "start": 12.12,
+      "end": 13.0,
+      "probability": 0.233
+    },
+    {
+      "word": "doesn't",
+      "start": 13.0,
+      "end": 13.36,
+      "probability": 0.7695
+    },
+    {
+      "word": "mean",
+      "start": 13.36,
+      "end": 13.64,
+      "probability": 0.7803
+    },
+    {
+      "word": "it's",
+      "start": 13.64,
+      "end": 13.94,
+      "probability": 0.5913
+    },
+    {
+      "word": "a",
+      "start": 13.94,
+      "end": 14.02,
+      "probability": 0.604
+    },
+    {
+      "word": "cringe",
+      "start": 14.02,
+      "end": 14.26,
+      "probability": 0.8931
+    },
+    {
+      "word": "i",
+      "start": 14.26,
+      "end": 14.72,
+      "probability": 0.3372
+    },
+    {
+      "word": "usually",
+      "start": 14.72,
+      "end": 15.12,
+      "probability": 0.9565
+    },
+    {
+      "word": "make",
+      "start": 15.12,
+      "end": 15.42,
+      "probability": 0.9546
+    },
+    {
+      "word": "videos",
+      "start": 15.42,
+      "end": 15.86,
+      "probability": 0.9082
+    },
+    {
+      "word": "in",
+      "start": 15.86,
+      "end": 16.12,
+      "probability": 0.5664
+    },
+    {
+      "word": "instagram",
+      "start": 16.12,
+      "end": 16.6,
+      "probability": 0.6011
+    },
+    {
+      "word": "like",
+      "start": 16.6,
+      "end": 17.3,
+      "probability": 0.7197
+    },
+    {
+      "word": "transition",
+      "start": 17.3,
+      "end": 17.74,
+      "probability": 0.8291
+    },
+    {
+      "word": "videos",
+      "start": 17.74,
+      "end": 18.22,
+      "probability": 0.8789
+    },
+    {
+      "word": ",transformation",
+      "start": 18.22,
+      "end": 18.96,
+      "probability": 0.6645
+    },
+    {
+      "word": "and",
+      "start": 18.96,
+      "end": 19.34,
+      "probability": 0.6021
+    },
+    {
+      "word": "all",
+      "start": 19.34,
+      "end": 19.56,
+      "probability": 0.9365
+    },
+    {
+      "word": "if",
+      "start": 19.56,
+      "end": 20.84,
+      "probability": 0.1573
+    },
+    {
+      "word": "you",
+      "start": 20.84,
+      "end": 20.98,
+      "probability": 0.71
+    },
+    {
+      "word": "watch",
+      "start": 20.98,
+      "end": 21.08,
+      "probability": 0.2112
+    },
+    {
+      "word": "that",
+      "start": 21.08,
+      "end": 21.08,
+      "probability": 0.4614
+    },
+    {
+      "word": "you",
+      "start": 21.08,
+      "end": 21.52,
+      "probability": 0.137
+    },
+    {
+      "word": "will",
+      "start": 21.52,
+      "end": 21.78,
+      "probability": 0.2759
+    },
+    {
+      "word": "know",
+      "start": 21.78,
+      "end": 21.78,
+      "probability": 0.3062
+    },
+    {
+      "word": "why",
+      "start": 21.78,
+      "end": 22.1,
+      "probability": 0.4026
+    },
+    {
+      "word": "i",
+      "start": 22.1,
+      "end": 22.1,
+      "probability": 0.4639
+    },
+    {
+      "word": "am",
+      "start": 22.1,
+      "end": 22.1,
+      "probability": 0.3716
+    },
+    {
+      "word": "doing",
+      "start": 22.1,
+      "end": 22.1,
+      "probability": 0.7236
+    },
+    {
+      "word": "this",
+      "start": 22.1,
+      "end": 22.84,
+      "probability": 0.458
+    },
+    {
+      "word": "we",
+      "start": 22.84,
+      "end": 23.44,
+      "probability": 0.1261
+    },
+    {
+      "word": "are",
+      "start": 23.44,
+      "end": 23.72,
+      "probability": 0.2332
+    },
+    {
+      "word": "doing",
+      "start": 23.72,
+      "end": 23.76,
+      "probability": 0.3032
+    },
+    {
+      "word": "this",
+      "start": 23.76,
+      "end": 24.22,
+      "probability": 0.6328
+    },
+    {
+      "word": "video",
+      "start": 24.22,
+      "end": 24.54,
+      "probability": 0.7349
+    },
+    {
+      "word": "my",
+      "start": 25.74,
+      "end": 26.06,
+      "probability": 0.0316
+    },
+    {
+      "word": "dad",
+      "start": 26.06,
+      "end": 26.3,
+      "probability": 0.1699
+    },
+    {
+      "word": "is",
+      "start": 26.3,
+      "end": 26.6,
+      "probability": 0.4324
+    },
+    {
+      "word": "very",
+      "start": 26.6,
+      "end": 26.88,
+      "probability": 0.7139
+    },
+    {
+      "word": "nice",
+      "start": 26.88,
+      "end": 27.26,
+      "probability": 0.3027
+    },
+    {
+      "word": "and",
+      "start": 27.26,
+      "end": 27.62,
+      "probability": 0.6089
+    },
+    {
+      "word": "he",
+      "start": 27.62,
+      "end": 27.78,
+      "probability": 0.3242
+    },
+    {
+      "word": "is",
+      "start": 27.78,
+      "end": 27.78,
+      "probability": 0.7324
+    },
+    {
+      "word": "very",
+      "start": 27.78,
+      "end": 27.78,
+      "probability": 0.7451
+    },
+    {
+      "word": "happy",
+      "start": 27.78,
+      "end": 28.2,
+      "probability": 0.582
+    },
+    {
+      "word": "if",
+      "start": 29.1,
+      "end": 29.46,
+      "probability": 0.0141
+    },
+    {
+      "word": "you",
+      "start": 29.46,
+      "end": 29.62,
+      "probability": 0.8374
+    },
+    {
+      "word": "watch",
+      "start": 29.62,
+      "end": 29.8,
+      "probability": 0.0625
+    },
+    {
+      "word": "that",
+      "start": 29.8,
+      "end": 29.98,
+      "probability": 0.0164
+    },
+    {
+      "word": "you",
+      "start": 29.98,
+      "end": 30.3,
+      "probability": 0.0316
+    },
+    {
+      "word": "will",
+      "start": 30.3,
+      "end": 30.3,
+      "probability": 0.334
+    },
+    {
+      "word": "know",
+      "start": 30.3,
+      "end": 30.3,
+      "probability": 0.0737
+    },
+    {
+      "word": "why",
+      "start": 30.3,
+      "end": 30.3,
+      "probability": 0.0145
+    },
+    {
+      "word": "i",
+      "start": 30.3,
+      "end": 30.4,
+      "probability": 0.4336
+    },
+    {
+      "word": "am",
+      "start": 30.4,
+      "end": 31.16,
+      "probability": 0.1857
+    },
+    {
+      "word": "doing",
+      "start": 31.16,
+      "end": 31.6,
+      "probability": 0.2019
+    },
+    {
+      "word": "this",
+      "start": 31.6,
+      "end": 31.62,
+      "probability": 0.6426
+    }
+  ]
+}

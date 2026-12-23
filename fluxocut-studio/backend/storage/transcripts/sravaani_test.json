@@ -1,0 +1,897 @@
+{
+  "success": true,
+  "model": "ARTPARK-IISc/SraVaani-1.0",
+  "device": "cuda",
+  "language": "kn",
+  "text": "ಒನ್ ಆಫ್ ದ ಬೆಸ್ಟ್ ಕಪಲ್ಸ್ ನಾನು ನೋಡಿರೋದ್ರಲ್ಲಿ ಅಂತಂದರೆ ನಮ್ಮ ಅಪ್ಪ ಮತ್ತೆ ನಮ್ಮಮ್ಮ ಇವರಿಬ್ಬರು ತುಂಬ ಮೆಚ್ಯೂರಿಟಿ ಇದ್ದರೂ ಇನ್ನೂ ಚೈಲ್ಡಿಶ್ ಅಪ್ ಬಿಹೇವ್ ಮಾಡ್ತಾರೆ ಈ ಏಜಲ್ಲೂ ಮತ್ತು ಇವರು ನೋಡಿದ್ಮೇಲೆ ಅನ್ಸಿದ್ದು ಲೈಕ್ ಆ್ಯಕ್ಟಿಂಗ್ ಚೈಲ್ಡಿಷ್ ನ ರಿಲೇಶನ್ಶಿಪ್ ಡಸ್ ಎನ್ ಮೀನ್ ಇಟ್ಸ್ ಸಕ್ರೀನ್ ಮತ್ತೆ ಆ ಯೂಶ್ವಲಿ ಮೇಕ್ ವೀಡಿಯೋಸ್ ಇನ್ ಇನ್ಸ್ಟಾಗ್ರಾಮ್ ಲೈಕ್ ಟ್ರಾನ್ಸೇಷನ್ ವೀಡಿಯೋಸ್ ಟ್ರಾನ್ಸ್ಫಾರ್ಮೇಶನ್ ಆ್ಯಂಡ್ ಆಲ್ ಅದು ನೋಡಿಬಿಟ್ಟು ಏನೋ ಬರೀ ನಿಂದೆ ಮಾಡ್ಕೊತೀಯಾ ನಮ್ಮದು ಒಂದು ವಿಡಿಯೋ ಮಾಡ್ಕೊಡು ಅಂತ ಮಾಡಿದ್ದೀನಿ ತುಂಬ ಚೆನ್ನಾಗಿದೆ ಫುಲ್ ಖುಷಿಯಾಗಿಬಿಟ್ಟಿದ್ದಾರೆ ನೀವು ನೋಡಿಬಿಟ್ಟು ವೀಡಿಯೋ ಹಾಗಿದೆಯಾ ಅಂತ ಕಮೆಂಟ್ ಮಾಡಿ",
+  "segment_count": 1,
+  "word_count": 73,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 85.76,
+      "text": "ಒನ್ ಆಫ್ ದ ಬೆಸ್ಟ್ ಕಪಲ್ಸ್ ನಾನು ನೋಡಿರೋದ್ರಲ್ಲಿ ಅಂತಂದರೆ ನಮ್ಮ ಅಪ್ಪ ಮತ್ತೆ ನಮ್ಮಮ್ಮ ಇವರಿಬ್ಬರು ತುಂಬ ಮೆಚ್ಯೂರಿಟಿ ಇದ್ದರೂ ಇನ್ನೂ ಚೈಲ್ಡಿಶ್ ಅಪ್ ಬಿಹೇವ್ ಮಾಡ್ತಾರೆ ಈ ಏಜಲ್ಲೂ ಮತ್ತು ಇವರು ನೋಡಿದ್ಮೇಲೆ ಅನ್ಸಿದ್ದು ಲೈಕ್ ಆ್ಯಕ್ಟಿಂಗ್ ಚೈಲ್ಡಿಷ್ ನ ರಿಲೇಶನ್ಶಿಪ್ ಡಸ್ ಎನ್ ಮೀನ್ ಇಟ್ಸ್ ಸಕ್ರೀನ್ ಮತ್ತೆ ಆ ಯೂಶ್ವಲಿ ಮೇಕ್ ವೀಡಿಯೋಸ್ ಇನ್ ಇನ್ಸ್ಟಾಗ್ರಾಮ್ ಲೈಕ್ ಟ್ರಾನ್ಸೇಷನ್ ವೀಡಿಯೋಸ್ ಟ್ರಾನ್ಸ್ಫಾರ್ಮೇಶನ್ ಆ್ಯಂಡ್ ಆಲ್ ಅದು ನೋಡಿಬಿಟ್ಟು ಏನೋ ಬರೀ ನಿಂದೆ ಮಾಡ್ಕೊತೀಯಾ ನಮ್ಮದು ಒಂದು ವಿಡಿಯೋ ಮಾಡ್ಕೊಡು ಅಂತ ಮಾಡಿದ್ದೀನಿ ತುಂಬ ಚೆನ್ನಾಗಿದೆ ಫುಲ್ ಖುಷಿಯಾಗಿಬಿಟ್ಟಿದ್ದಾರೆ ನೀವು ನೋಡಿಬಿಟ್ಟು ವೀಡಿಯೋ ಹಾಗಿದೆಯಾ ಅಂತ ಕಮೆಂಟ್ ಮಾಡಿ",
+      "words": [
+        {
+          "word": "ಒನ್",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": null
+        },
+        {
+          "word": "ಆಫ್",
+          "start": 0.16,
+          "end": 0.48,
+          "probability": null
+        },
+        {
+          "word": "ದ",
+          "start": 0.48,
+          "end": 0.72,
+          "probability": null
+        },
+        {
+          "word": "ಬೆಸ್ಟ್",
+          "start": 0.72,
+          "end": 1.12,
+          "probability": null
+        },
+        {
+          "word": "ಕಪಲ್ಸ್",
+          "start": 1.12,
+          "end": 1.68,
+          "probability": null
+        },
+        {
+          "word": "ನಾನು",
+          "start": 1.68,
+          "end": 1.84,
+          "probability": null
+        },
+        {
+          "word": "ನೋಡಿರೋದ್ರಲ್ಲಿ",
+          "start": 1.84,
+          "end": 2.64,
+          "probability": null
+        },
+        {
+          "word": "ಅಂತಂದರೆ",
+          "start": 2.64,
+          "end": 3.28,
+          "probability": null
+        },
+        {
+          "word": "ನಮ್ಮ",
+          "start": 3.28,
+          "end": 3.52,
+          "probability": null
+        },
+        {
+          "word": "ಅಪ್ಪ",
+          "start": 3.52,
+          "end": 3.84,
+          "probability": null
+        },
+        {
+          "word": "ಮತ್ತೆ",
+          "start": 3.84,
+          "end": 4.16,
+          "probability": null
+        },
+        {
+          "word": "ನಮ್ಮಮ್ಮ",
+          "start": 4.16,
+          "end": 4.8,
+          "probability": null
+        },
+        {
+          "word": "ಇವರಿಬ್ಬರು",
+          "start": 4.8,
+          "end": 5.52,
+          "probability": null
+        },
+        {
+          "word": "ತುಂಬ",
+          "start": 5.52,
+          "end": 5.68,
+          "probability": null
+        },
+        {
+          "word": "ಮೆಚ್ಯೂರಿಟಿ",
+          "start": 5.68,
+          "end": 6.48,
+          "probability": null
+        },
+        {
+          "word": "ಇದ್ದರೂ",
+          "start": 6.48,
+          "end": 6.64,
+          "probability": null
+        },
+        {
+          "word": "ಇನ್ನೂ",
+          "start": 6.64,
+          "end": 6.88,
+          "probability": null
+        },
+        {
+          "word": "ಚೈಲ್ಡಿಶ್",
+          "start": 6.88,
+          "end": 7.44,
+          "probability": null
+        },
+        {
+          "word": "ಅಪ್",
+          "start": 7.44,
+          "end": 7.6,
+          "probability": null
+        },
+        {
+          "word": "ಬಿಹೇವ್",
+          "start": 7.6,
+          "end": 8.0,
+          "probability": null
+        },
+        {
+          "word": "ಮಾಡ್ತಾರೆ",
+          "start": 8.0,
+          "end": 8.24,
+          "probability": null
+        },
+        {
+          "word": "ಈ",
+          "start": 8.24,
+          "end": 8.4,
+          "probability": null
+        },
+        {
+          "word": "ಏಜಲ್ಲೂ",
+          "start": 8.4,
+          "end": 9.04,
+          "probability": null
+        },
+        {
+          "word": "ಮತ್ತು",
+          "start": 9.04,
+          "end": 9.36,
+          "probability": null
+        },
+        {
+          "word": "ಇವರು",
+          "start": 9.36,
+          "end": 9.68,
+          "probability": null
+        },
+        {
+          "word": "ನೋಡಿದ್ಮೇಲೆ",
+          "start": 9.68,
+          "end": 10.24,
+          "probability": null
+        },
+        {
+          "word": "ಅನ್ಸಿದ್ದು",
+          "start": 10.24,
+          "end": 10.8,
+          "probability": null
+        },
+        {
+          "word": "ಲೈಕ್",
+          "start": 10.8,
+          "end": 11.12,
+          "probability": null
+        },
+        {
+          "word": "ಆ್ಯಕ್ಟಿಂಗ್",
+          "start": 11.12,
+          "end": 11.6,
+          "probability": null
+        },
+        {
+          "word": "ಚೈಲ್ಡಿಷ್",
+          "start": 11.6,
+          "end": 12.16,
+          "probability": null
+        },
+        {
+          "word": "ನ",
+          "start": 12.16,
+          "end": 12.32,
+          "probability": null
+        },
+        {
+          "word": "ರಿಲೇಶನ್ಶಿಪ್",
+          "start": 12.32,
+          "end": 13.12,
+          "probability": null
+        },
+        {
+          "word": "ಡಸ್",
+          "start": 13.12,
+          "end": 13.36,
+          "probability": null
+        },
+        {
+          "word": "ಎನ್",
+          "start": 13.36,
+          "end": 13.52,
+          "probability": null
+        },
+        {
+          "word": "ಮೀನ್",
+          "start": 13.52,
+          "end": 13.76,
+          "probability": null
+        },
+        {
+          "word": "ಇಟ್ಸ್",
+          "start": 13.76,
+          "end": 14.0,
+          "probability": null
+        },
+        {
+          "word": "ಸಕ್ರೀನ್",
+          "start": 14.0,
+          "end": 14.4,
+          "probability": null
+        },
+        {
+          "word": "ಮತ್ತೆ",
+          "start": 14.4,
+          "end": 14.56,
+          "probability": null
+        },
+        {
+          "word": "ಆ",
+          "start": 14.56,
+          "end": 14.72,
+          "probability": null
+        },
+        {
+          "word": "ಯೂಶ್ವಲಿ",
+          "start": 14.72,
+          "end": 15.2,
+          "probability": null
+        },
+        {
+          "word": "ಮೇಕ್",
+          "start": 15.2,
+          "end": 15.52,
+          "probability": null
+        },
+        {
+          "word": "ವೀಡಿಯೋಸ್",
+          "start": 15.52,
+          "end": 16.0,
+          "probability": null
+        },
+        {
+          "word": "ಇನ್",
+          "start": 16.0,
+          "end": 16.24,
+          "probability": null
+        },
+        {
+          "word": "ಇನ್ಸ್ಟಾಗ್ರಾಮ್",
+          "start": 16.24,
+          "end": 16.96,
+          "probability": null
+        },
+        {
+          "word": "ಲೈಕ್",
+          "start": 16.96,
+          "end": 17.28,
+          "probability": null
+        },
+        {
+          "word": "ಟ್ರಾನ್ಸೇಷನ್",
+          "start": 17.28,
+          "end": 18.0,
+          "probability": null
+        },
+        {
+          "word": "ವೀಡಿಯೋಸ್",
+          "start": 18.0,
+          "end": 18.56,
+          "probability": null
+        },
+        {
+          "word": "ಟ್ರಾನ್ಸ್ಫಾರ್ಮೇಶನ್",
+          "start": 18.56,
+          "end": 19.44,
+          "probability": null
+        },
+        {
+          "word": "ಆ್ಯಂಡ್",
+          "start": 19.44,
+          "end": 19.68,
+          "probability": null
+        },
+        {
+          "word": "ಆಲ್",
+          "start": 19.68,
+          "end": 20.56,
+          "probability": null
+        },
+        {
+          "word": "ಅದು",
+          "start": 20.56,
+          "end": 20.8,
+          "probability": null
+        },
+        {
+          "word": "ನೋಡಿಬಿಟ್ಟು",
+          "start": 20.8,
+          "end": 21.44,
+          "probability": null
+        },
+        {
+          "word": "ಏನೋ",
+          "start": 21.44,
+          "end": 21.92,
+          "probability": null
+        },
+        {
+          "word": "ಬರೀ",
+          "start": 21.92,
+          "end": 22.16,
+          "probability": null
+        },
+        {
+          "word": "ನಿಂದೆ",
+          "start": 22.16,
+          "end": 22.64,
+          "probability": null
+        },
+        {
+          "word": "ಮಾಡ್ಕೊತೀಯಾ",
+          "start": 22.64,
+          "end": 23.36,
+          "probability": null
+        },
+        {
+          "word": "ನಮ್ಮದು",
+          "start": 23.36,
+          "end": 23.76,
+          "probability": null
+        },
+        {
+          "word": "ಒಂದು",
+          "start": 23.76,
+          "end": 24.24,
+          "probability": null
+        },
+        {
+          "word": "ವಿಡಿಯೋ",
+          "start": 24.24,
+          "end": 24.72,
+          "probability": null
+        },
+        {
+          "word": "ಮಾಡ್ಕೊಡು",
+          "start": 24.72,
+          "end": 25.2,
+          "probability": null
+        },
+        {
+          "word": "ಅಂತ",
+          "start": 25.2,
+          "end": 25.92,
+          "probability": null
+        },
+        {
+          "word": "ಮಾಡಿದ್ದೀನಿ",
+          "start": 25.92,
+          "end": 26.72,
+          "probability": null
+        },
+        {
+          "word": "ತುಂಬ",
+          "start": 26.72,
+          "end": 26.96,
+          "probability": null
+        },
+        {
+          "word": "ಚೆನ್ನಾಗಿದೆ",
+          "start": 26.96,
+          "end": 27.6,
+          "probability": null
+        },
+        {
+          "word": "ಫುಲ್",
+          "start": 27.6,
+          "end": 27.92,
+          "probability": null
+        },
+        {
+          "word": "ಖುಷಿಯಾಗಿಬಿಟ್ಟಿದ್ದಾರೆ",
+          "start": 27.92,
+          "end": 29.28,
+          "probability": null
+        },
+        {
+          "word": "ನೀವು",
+          "start": 29.28,
+          "end": 29.68,
+          "probability": null
+        },
+        {
+          "word": "ನೋಡಿಬಿಟ್ಟು",
+          "start": 29.68,
+          "end": 30.16,
+          "probability": null
+        },
+        {
+          "word": "ವೀಡಿಯೋ",
+          "start": 30.16,
+          "end": 30.56,
+          "probability": null
+        },
+        {
+          "word": "ಹಾಗಿದೆಯಾ",
+          "start": 30.56,
+          "end": 30.96,
+          "probability": null
+        },
+        {
+          "word": "ಅಂತ",
+          "start": 30.96,
+          "end": 31.12,
+          "probability": null
+        },
+        {
+          "word": "ಕಮೆಂಟ್",
+          "start": 31.12,
+          "end": 31.68,
+          "probability": null
+        },
+        {
+          "word": "ಮಾಡಿ",
+          "start": 31.68,
+          "end": 85.76,
+          "probability": null
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "ಒನ್",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": null
+    },
+    {
+      "word": "ಆಫ್",
+      "start": 0.16,
+      "end": 0.48,
+      "probability": null
+    },
+    {
+      "word": "ದ",
+      "start": 0.48,
+      "end": 0.72,
+      "probability": null
+    },
+    {
+      "word": "ಬೆಸ್ಟ್",
+      "start": 0.72,
+      "end": 1.12,
+      "probability": null
+    },
+    {
+      "word": "ಕಪಲ್ಸ್",
+      "start": 1.12,
+      "end": 1.68,
+      "probability": null
+    },
+    {
+      "word": "ನಾನು",
+      "start": 1.68,
+      "end": 1.84,
+      "probability": null
+    },
+    {
+      "word": "ನೋಡಿರೋದ್ರಲ್ಲಿ",
+      "start": 1.84,
+      "end": 2.64,
+      "probability": null
+    },
+    {
+      "word": "ಅಂತಂದರೆ",
+      "start": 2.64,
+      "end": 3.28,
+      "probability": null
+    },
+    {
+      "word": "ನಮ್ಮ",
+      "start": 3.28,
+      "end": 3.52,
+      "probability": null
+    },
+    {
+      "word": "ಅಪ್ಪ",
+      "start": 3.52,
+      "end": 3.84,
+      "probability": null
+    },
+    {
+      "word": "ಮತ್ತೆ",
+      "start": 3.84,
+      "end": 4.16,
+      "probability": null
+    },
+    {
+      "word": "ನಮ್ಮಮ್ಮ",
+      "start": 4.16,
+      "end": 4.8,
+      "probability": null
+    },
+    {
+      "word": "ಇವರಿಬ್ಬರು",
+      "start": 4.8,
+      "end": 5.52,
+      "probability": null
+    },
+    {
+      "word": "ತುಂಬ",
+      "start": 5.52,
+      "end": 5.68,
+      "probability": null
+    },
+    {
+      "word": "ಮೆಚ್ಯೂರಿಟಿ",
+      "start": 5.68,
+      "end": 6.48,
+      "probability": null
+    },
+    {
+      "word": "ಇದ್ದರೂ",
+      "start": 6.48,
+      "end": 6.64,
+      "probability": null
+    },
+    {
+      "word": "ಇನ್ನೂ",
+      "start": 6.64,
+      "end": 6.88,
+      "probability": null
+    },
+    {
+      "word": "ಚೈಲ್ಡಿಶ್",
+      "start": 6.88,
+      "end": 7.44,
+      "probability": null
+    },
+    {
+      "word": "ಅಪ್",
+      "start": 7.44,
+      "end": 7.6,
+      "probability": null
+    },
+    {
+      "word": "ಬಿಹೇವ್",
+      "start": 7.6,
+      "end": 8.0,
+      "probability": null
+    },
+    {
+      "word": "ಮಾಡ್ತಾರೆ",
+      "start": 8.0,
+      "end": 8.24,
+      "probability": null
+    },
+    {
+      "word": "ಈ",
+      "start": 8.24,
+      "end": 8.4,
+      "probability": null
+    },
+    {
+      "word": "ಏಜಲ್ಲೂ",
+      "start": 8.4,
+      "end": 9.04,
+      "probability": null
+    },
+    {
+      "word": "ಮತ್ತು",
+      "start": 9.04,
+      "end": 9.36,
+      "probability": null
+    },
+    {
+      "word": "ಇವರು",
+      "start": 9.36,
+      "end": 9.68,
+      "probability": null
+    },
+    {
+      "word": "ನೋಡಿದ್ಮೇಲೆ",
+      "start": 9.68,
+      "end": 10.24,
+      "probability": null
+    },
+    {
+      "word": "ಅನ್ಸಿದ್ದು",
+      "start": 10.24,
+      "end": 10.8,
+      "probability": null
+    },
+    {
+      "word": "ಲೈಕ್",
+      "start": 10.8,
+      "end": 11.12,
+      "probability": null
+    },
+    {
+      "word": "ಆ್ಯಕ್ಟಿಂಗ್",
+      "start": 11.12,
+      "end": 11.6,
+      "probability": null
+    },
+    {
+      "word": "ಚೈಲ್ಡಿಷ್",
+      "start": 11.6,
+      "end": 12.16,
+      "probability": null
+    },
+    {
+      "word": "ನ",
+      "start": 12.16,
+      "end": 12.32,
+      "probability": null
+    },
+    {
+      "word": "ರಿಲೇಶನ್ಶಿಪ್",
+      "start": 12.32,
+      "end": 13.12,
+      "probability": null
+    },
+    {
+      "word": "ಡಸ್",
+      "start": 13.12,
+      "end": 13.36,
+      "probability": null
+    },
+    {
+      "word": "ಎನ್",
+      "start": 13.36,
+      "end": 13.52,
+      "probability": null
+    },
+    {
+      "word": "ಮೀನ್",
+      "start": 13.52,
+      "end": 13.76,
+      "probability": null
+    },
+    {
+      "word": "ಇಟ್ಸ್",
+      "start": 13.76,
+      "end": 14.0,
+      "probability": null
+    },
+    {
+      "word": "ಸಕ್ರೀನ್",
+      "start": 14.0,
+      "end": 14.4,
+      "probability": null
+    },
+    {
+      "word": "ಮತ್ತೆ",
+      "start": 14.4,
+      "end": 14.56,
+      "probability": null
+    },
+    {
+      "word": "ಆ",
+      "start": 14.56,
+      "end": 14.72,
+      "probability": null
+    },
+    {
+      "word": "ಯೂಶ್ವಲಿ",
+      "start": 14.72,
+      "end": 15.2,
+      "probability": null
+    },
+    {
+      "word": "ಮೇಕ್",
+      "start": 15.2,
+      "end": 15.52,
+      "probability": null
+    },
+    {
+      "word": "ವೀಡಿಯೋಸ್",
+      "start": 15.52,
+      "end": 16.0,
+      "probability": null
+    },
+    {
+      "word": "ಇನ್",
+      "start": 16.0,
+      "end": 16.24,
+      "probability": null
+    },
+    {
+      "word": "ಇನ್ಸ್ಟಾಗ್ರಾಮ್",
+      "start": 16.24,
+      "end": 16.96,
+      "probability": null
+    },
+    {
+      "word": "ಲೈಕ್",
+      "start": 16.96,
+      "end": 17.28,
+      "probability": null
+    },
+    {
+      "word": "ಟ್ರಾನ್ಸೇಷನ್",
+      "start": 17.28,
+      "end": 18.0,
+      "probability": null
+    },
+    {
+      "word": "ವೀಡಿಯೋಸ್",
+      "start": 18.0,
+      "end": 18.56,
+      "probability": null
+    },
+    {
+      "word": "ಟ್ರಾನ್ಸ್ಫಾರ್ಮೇಶನ್",
+      "start": 18.56,
+      "end": 19.44,
+      "probability": null
+    },
+    {
+      "word": "ಆ್ಯಂಡ್",
+      "start": 19.44,
+      "end": 19.68,
+      "probability": null
+    },
+    {
+      "word": "ಆಲ್",
+      "start": 19.68,
+      "end": 20.56,
+      "probability": null
+    },
+    {
+      "word": "ಅದು",
+      "start": 20.56,
+      "end": 20.8,
+      "probability": null
+    },
+    {
+      "word": "ನೋಡಿಬಿಟ್ಟು",
+      "start": 20.8,
+      "end": 21.44,
+      "probability": null
+    },
+    {
+      "word": "ಏನೋ",
+      "start": 21.44,
+      "end": 21.92,
+      "probability": null
+    },
+    {
+      "word": "ಬರೀ",
+      "start": 21.92,
+      "end": 22.16,
+      "probability": null
+    },
+    {
+      "word": "ನಿಂದೆ",
+      "start": 22.16,
+      "end": 22.64,
+      "probability": null
+    },
+    {
+      "word": "ಮಾಡ್ಕೊತೀಯಾ",
+      "start": 22.64,
+      "end": 23.36,
+      "probability": null
+    },
+    {
+      "word": "ನಮ್ಮದು",
+      "start": 23.36,
+      "end": 23.76,
+      "probability": null
+    },
+    {
+      "word": "ಒಂದು",
+      "start": 23.76,
+      "end": 24.24,
+      "probability": null
+    },
+    {
+      "word": "ವಿಡಿಯೋ",
+      "start": 24.24,
+      "end": 24.72,
+      "probability": null
+    },
+    {
+      "word": "ಮಾಡ್ಕೊಡು",
+      "start": 24.72,
+      "end": 25.2,
+      "probability": null
+    },
+    {
+      "word": "ಅಂತ",
+      "start": 25.2,
+      "end": 25.92,
+      "probability": null
+    },
+    {
+      "word": "ಮಾಡಿದ್ದೀನಿ",
+      "start": 25.92,
+      "end": 26.72,
+      "probability": null
+    },
+    {
+      "word": "ತುಂಬ",
+      "start": 26.72,
+      "end": 26.96,
+      "probability": null
+    },
+    {
+      "word": "ಚೆನ್ನಾಗಿದೆ",
+      "start": 26.96,
+      "end": 27.6,
+      "probability": null
+    },
+    {
+      "word": "ಫುಲ್",
+      "start": 27.6,
+      "end": 27.92,
+      "probability": null
+    },
+    {
+      "word": "ಖುಷಿಯಾಗಿಬಿಟ್ಟಿದ್ದಾರೆ",
+      "start": 27.92,
+      "end": 29.28,
+      "probability": null
+    },
+    {
+      "word": "ನೀವು",
+      "start": 29.28,
+      "end": 29.68,
+      "probability": null
+    },
+    {
+      "word": "ನೋಡಿಬಿಟ್ಟು",
+      "start": 29.68,
+      "end": 30.16,
+      "probability": null
+    },
+    {
+      "word": "ವೀಡಿಯೋ",
+      "start": 30.16,
+      "end": 30.56,
+      "probability": null
+    },
+    {
+      "word": "ಹಾಗಿದೆಯಾ",
+      "start": 30.56,
+      "end": 30.96,
+      "probability": null
+    },
+    {
+      "word": "ಅಂತ",
+      "start": 30.96,
+      "end": 31.12,
+      "probability": null
+    },
+    {
+      "word": "ಕಮೆಂಟ್",
+      "start": 31.12,
+      "end": 31.68,
+      "probability": null
+    },
+    {
+      "word": "ಮಾಡಿ",
+      "start": 31.68,
+      "end": 85.76,
+      "probability": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Python environment
+fluxocut-studio/backend-env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+fluxocut-studio/sravaani-env/
+fluxocut-studio/backend/storage/uploads/
